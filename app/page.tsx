@@ -69,7 +69,7 @@ const pricing = [
     note: "Recommended for 2BR",
   },
   {
-    title: "36 ft Truck",
+    title: "26 ft Truck",
     price: "$850",
     note: "Recommended for 3+BR",
   },
