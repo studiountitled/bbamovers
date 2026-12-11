@@ -312,8 +312,8 @@ export default function Home() {
             </div>
             <div className="relative z-10 grid items-center gap-12 lg:grid-cols-[1.1fr_0.9fr]">
               <div className="text-[17px] sm:text-[18px]">
-                <p className="text-xs uppercase tracking-[0.3em] text-[color:var(--muted)]">
-                  Professional Moving & Relocation Services
+                <p className="text-xs uppercase tracking-[0.2em] text-[color:var(--muted)]">
+                  Residential & Commercial Moving
                 </p>
                 <h1 className="section-title mt-4 text-4xl font-semibold leading-tight text-[color:var(--ink)] sm:text-6xl">
                   Movers in Montgomery, AL Serving Alabama and Georgia
@@ -346,20 +346,16 @@ export default function Home() {
 
               <div className="glass-card hidden rounded-[28px] p-6 lg:block">
                 <div className="rounded-2xl bg-[color:var(--brand-ember)]/10 p-6 text-[16.5px] sm:text-[17px]">
-                  <p className="text-xs uppercase tracking-[0.3em] text-[color:var(--muted)]">
-                    A move plan built around your needs
+                  <p className="text-xs uppercase tracking-[0.2em] text-[color:var(--muted)]">
+                    Moving made simpler
                   </p>
                   <h2 className="section-title mt-4 text-3xl font-semibold text-[color:var(--ink)] sm:text-4xl">
-                    Clear details before move day.
+                    A clear plan for move day.
                   </h2>
                   <p className="mt-3 text-base text-[color:var(--muted)]">
-                    BBA Movers reviews the route, truck size, stairs, access,
-                    and specialty items before confirming your moving plan.
+                    We confirm your route, truck size, access, and specialty
+                    items before scheduling.
                   </p>
-                  <div className="mt-6 rounded-2xl border border-white/50 bg-white/80 p-4 text-base text-[color:var(--muted)]">
-                    Based in Montgomery and serving Alabama and Georgia routes.
-                    Full truck packages and movers-only help are available.
-                  </div>
                 </div>
               </div>
             </div>
