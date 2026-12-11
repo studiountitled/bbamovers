@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Analytics } from "@vercel/analytics/next";
 import { Oswald, Source_Sans_3 } from "next/font/google";
 import { businessName, siteUrl } from "@/lib/seo";
+import FloatingContactActions from "./components/FloatingContactActions";
 import "./globals.css";
 
 const sourceSans = Source_Sans_3({
@@ -81,6 +82,7 @@ export default function RootLayout({
     <html lang="en">
       <body className={`${sourceSans.variable} ${oswald.variable} antialiased`}>
         {children}
+        <FloatingContactActions />
         <Analytics />
       </body>
     </html>

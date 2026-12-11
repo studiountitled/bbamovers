@@ -262,7 +262,7 @@ export default function Home() {
           __html: JSON.stringify(jsonLd.faq(faqs)),
         }}
       />
-      <div className="px-6 pb-16 pt-8 sm:px-10 lg:px-16">
+      <div className="px-6 pb-28 pt-8 sm:px-10 lg:px-16">
         <header className="relative mx-auto flex w-full max-w-6xl items-center justify-between gap-6">
           <div className="flex items-center gap-3">
             <div className="flex h-14 w-14 items-center justify-center rounded-full bg-[color:var(--brand-ember)]/10">
@@ -773,25 +773,6 @@ export default function Home() {
           </div>
         </div>
       </footer>
-
-      <div className="fixed bottom-4 left-1/2 z-50 w-[calc(100%-2rem)] max-w-md -translate-x-1/2 md:hidden">
-        <div className="glass-card flex items-center justify-between gap-3 rounded-full px-4 py-3">
-          <div>
-            <p className="text-xs uppercase tracking-[0.2em] text-[color:var(--muted)]">
-              Ready to move?
-            </p>
-            <p className="text-sm font-semibold text-[color:var(--ink)]">
-              Get your quote today
-            </p>
-          </div>
-          <a
-            className="cta-button rounded-full px-4 py-2 text-sm font-semibold"
-            href="#quote"
-          >
-            Quote
-          </a>
-        </div>
-      </div>
     </div>
   );
 }
