@@ -175,7 +175,7 @@ const reviews = [
 
 const galleryImages = [
   "/gallery-5.jpg",
-  "/gallery-10.jpg",
+  "/Moving%20photo%20.png",
   "/gallery-8.jpg",
   "/gallery-2.jpg",
   "/gallery-1.jpg",
@@ -405,7 +405,7 @@ export default function Home() {
                     <Image
                       src={
                         service.title === "Residential Moving in Alabama"
-                          ? "/gallery-3.jpg"
+                          ? "/Residential%20Moving.png"
                           : service.title === "Commercial Moving Services"
                             ? "/gallery-2.jpg"
                             : service.title ===
@@ -414,7 +414,7 @@ export default function Home() {
                               : service.title ===
                                   "Movers Only Loading and Unloading"
                                 ? "/gallery-13.jpg"
-                                : "/gallery-11.jpg"
+                                : "/BBA_Movers_Piano_Move.png"
                       }
                       alt={`${businessName} ${service.title.toLowerCase()} service`}
                       width={600}

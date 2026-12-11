@@ -42,7 +42,7 @@ export const seoServices: SeoService[] = [
     slug: "residential-moving",
     description:
       "Home and apartment movers based in Montgomery and serving Alabama, with careful loading, furniture protection, disassembly, and clear pricing.",
-    image: "/gallery-3.jpg",
+    image: "/Residential%20Moving.png",
     intro:
       "Moving to a new home should feel organized from the first call. BBA Movers plans the truck size, route, stairs, furniture needs, and crew before move day, then handles loading and unloading with care.",
     included: [
@@ -141,7 +141,7 @@ export const seoServices: SeoService[] = [
     slug: "piano-moving",
     description:
       "Piano movers serving Montgomery and surrounding routes for upright, baby grand, and specialty piano moves between rooms or addresses.",
-    image: "/gallery-11.jpg",
+    image: "/BBA_Movers_Piano_Move.png",
     intro:
       "Pianos require a different plan from standard furniture. BBA Movers reviews the piano type, path, steps, turns, doorways, and destination before confirming the crew and equipment for the job.",
     included: [
