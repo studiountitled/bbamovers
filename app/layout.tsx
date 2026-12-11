@@ -48,7 +48,7 @@ export const metadata: Metadata = {
     siteName: businessName,
     images: [
       {
-        url: "/hero-move.jpg",
+        url: "/Moving%20photo.png",
         width: 1000,
         height: 1332,
         alt: "BBA Movers team loading furniture for a move",
@@ -62,7 +62,7 @@ export const metadata: Metadata = {
     title: "Movers in Montgomery, AL | BBA Movers",
     description:
       "Residential, commercial, piano, movers-only, and long-distance moving across Alabama and Georgia.",
-    images: ["/hero-move.jpg"],
+    images: ["/Moving%20photo.png"],
   },
   icons: {
     icon: "/logo.png",

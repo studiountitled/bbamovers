@@ -175,7 +175,7 @@ const reviews = [
 
 const galleryImages = [
   "/gallery-5.jpg",
-  "/Moving%20photo%20.png",
+  "/Moving%20photo.png",
   "/gallery-8.jpg",
   "/gallery-2.jpg",
   "/gallery-1.jpg",
@@ -365,7 +365,7 @@ export default function Home() {
             </div>
             <div className="relative z-10 mt-10 lg:mt-12">
               <Image
-                src="/hero-move.jpg"
+                src="/Moving%20photo.png"
                 alt="BBA Movers team loading furniture for a residential move in Alabama"
                 width={1400}
                 height={720}

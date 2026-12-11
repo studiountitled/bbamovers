@@ -328,7 +328,7 @@ export const jsonLd = {
     name: businessName,
     url: siteUrl,
     telephone: businessPhone,
-    image: `${siteUrl}/hero-move.jpg`,
+    image: `${siteUrl}/Moving%20photo.png`,
     logo: `${siteUrl}/logo.png`,
     priceRange: "$$",
     address: {
