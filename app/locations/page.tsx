@@ -32,7 +32,7 @@ export default function LocationsPage() {
           </h1>
           <p className="mt-5 text-[color:var(--muted)]">
             Based in Montgomery, BBA Movers handles local, one-way, and
-            long-distance moves throughout Alabama and along Georgia routes.
+            moving services throughout Alabama and along Georgia routes.
             Explore planning details for the cities we serve most often.
           </p>
         </header>

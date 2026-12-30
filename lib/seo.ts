@@ -65,73 +65,7 @@ export const seoServices: SeoService[] = [
       {
         question: "Is furniture disassembly included?",
         answer:
-          "Disassembly needed for the move is free. Assembly for beds, washing machines, and dryers is $50 per item; other furniture assembly is free.",
-      },
-    ],
-  },
-  {
-    title: "Commercial Moving Services",
-    shortTitle: "Commercial Moving",
-    slug: "commercial-moving",
-    description:
-      "Office, retail, and small-business movers serving Montgomery and nearby Alabama cities, with evening and weekend availability by request.",
-    image: "/gallery-2.jpg",
-    intro:
-      "BBA Movers coordinates small-business, office, and retail moves around your operating schedule. We plan access, equipment, furniture, and loading order so the items needed first can come off the truck first.",
-    included: [
-      "Office furniture, boxed records, fixtures, and equipment",
-      "Loading plans organized around the new workspace",
-      "Evening and weekend availability by request",
-      "Clear communication with one move-day contact",
-    ],
-    tips: [
-      "Label boxes by department or destination room.",
-      "Confirm loading-zone and elevator access at both properties.",
-      "Move sensitive records, cash, and employee devices under your own supervision.",
-    ],
-    faqs: [
-      {
-        question: "Can you move a business outside normal working hours?",
-        answer:
-          "Evening and weekend scheduling may be available. Include your preferred time window in the quote request so availability can be confirmed.",
-      },
-      {
-        question: "How should we prepare office equipment?",
-        answer:
-          "Disconnect, label, and securely pack electronics before arrival. Mention bulky or unusually heavy equipment when requesting the quote.",
-      },
-    ],
-  },
-  {
-    title: "Long Distance Moving from Alabama to Georgia",
-    shortTitle: "Long Distance Moving",
-    slug: "long-distance-moving",
-    description:
-      "One-way and long-distance moving across Alabama, Georgia, and nearby Southeast routes with truck-size planning and clear mileage details.",
-    image: "/gallery-12.jpg",
-    intro:
-      "For moves between cities or across state lines, the route matters as much as the truck. BBA Movers confirms pickup, drop-off, mileage, truck size, access details, and specialty items before finalizing the plan.",
-    included: [
-      "One-way routes across Alabama, Georgia, and nearby states",
-      "Truck-size planning based on the amount being moved",
-      "Furniture protection, loading, transportation, and unloading",
-      "Pickup and delivery scheduling coordinated before move day",
-    ],
-    tips: [
-      "Provide complete pickup and drop-off addresses for mileage planning.",
-      "Keep medication, documents, valuables, and overnight essentials with you.",
-      "Confirm everything will fit the selected truck before move day.",
-    ],
-    faqs: [
-      {
-        question: "How are long-distance mileage fees calculated?",
-        answer:
-          "Mileage fees of $0-$3 per mile might be charged for the distance from the pickup to the drop-off location in some cases. Your route is reviewed before pricing is confirmed.",
-      },
-      {
-        question: "What if everything does not fit in the selected truck?",
-        answer:
-          "An additional trip may be needed and charged if items remain after the truck is full. BBA Movers discounts subsequent trips.",
+          "Assembly fees may apply in some cases.",
       },
     ],
   },
@@ -240,7 +174,7 @@ export const seoLocations: SeoLocation[] = [
     slug: "auburn-al",
     title: "Movers in Auburn, AL",
     description:
-      "Moving help in Auburn, Alabama for apartments, homes, offices, rental trucks, and long-distance routes. Request a quote from BBA Movers.",
+      "Moving help in Auburn, Alabama for apartments, homes, rental trucks, and piano moves. Request a quote from BBA Movers.",
     intro:
       "BBA Movers serves Auburn moves that need a full truck and crew as well as labor-only loading or unloading. The team plans around stairs, building access, truck size, and the route before pricing is confirmed.",
     image: "/gallery-10.jpg",
@@ -257,7 +191,7 @@ export const seoLocations: SeoLocation[] = [
     slug: "birmingham-al",
     title: "Movers in Birmingham, AL",
     description:
-      "Birmingham moving services for residential, commercial, piano, and long-distance moves with truck packages and movers-only options.",
+      "Birmingham moving services for residential and piano moves with truck packages and movers-only options.",
     intro:
       "BBA Movers provides scheduled moving help for Birmingham homes, apartments, offices, and storage units. Every quote considers the route, access, truck size, stairs, and specialty items so the move can be planned clearly.",
     image: "/gallery-8.jpg",
@@ -313,7 +247,7 @@ export const seoLocations: SeoLocation[] = [
       "BBA Movers coordinates planned routes to and from Atlanta for customers moving between Georgia and Alabama. Detailed pickup and delivery information helps the team estimate mileage, access, timing, and truck needs before move day.",
     image: "/gallery-2.jpg",
     planning: [
-      "Share complete addresses and preferred arrival windows for long-distance planning.",
+      "Share complete addresses and preferred arrival windows so the crew can plan the route.",
       "Confirm loading-zone, elevator, and building requirements before the move.",
       "Keep essentials separate in case you need them before the truck is unloaded.",
     ],

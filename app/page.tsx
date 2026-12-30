@@ -16,16 +16,6 @@ const services = [
     copy: "Home and apartment movers with clear timelines, careful furniture protection, and respectful crews.",
   },
   {
-    title: "Commercial Moving Services",
-    slug: "commercial-moving",
-    copy: "Office and small-business moves with after-hours and weekend availability to keep your business running.",
-  },
-  {
-    title: "Long Distance Moving from Alabama to Georgia",
-    slug: "long-distance-moving",
-    copy: "Coordinated one-way and long-distance moving across Alabama, Georgia, and nearby Southeast routes.",
-  },
-  {
     title: "Piano Moving Services",
     slug: "piano-moving",
     copy: "Safe, smooth, and secure piano relocation within the same building or to a new location.",
@@ -54,11 +44,6 @@ const processSteps = [
 
 const pricing = [
   {
-    title: "10 ft Truck",
-    price: "$300",
-    note: "Recommended for studio",
-  },
-  {
     title: "15 ft Truck",
     price: "$450",
     note: "Recommended for 1BR",
@@ -82,28 +67,23 @@ const pricingNotes = [
   "Up to $100/floor stairs fee to go downstairs.",
   "Up to $150/floor stairs fee to go upstairs.",
   "Free disassembly.",
-  "$50 per item assembly for beds, washing machines & dryers.",
-  "Free assembly for all other furniture items.",
+  "Assembly fees may apply in some cases.",
   '*Some orders may be subject to additional "truck fees".',
   "*Rates updated as of 10 May 2026 and may be subject to changes in the future.",
 ];
 
 const moversOnlyPricing = [
   {
-    title: "10 ft Truck",
-    price: "$150 load / $100 unload",
-  },
-  {
     title: "15 ft Truck",
     price: "$200 load / $150 unload",
   },
   {
     title: "20 ft Truck",
-    price: "$260 load / $220 unload",
+    price: "$300 load / $220 unload",
   },
   {
     title: "26 ft Truck",
-    price: "$380 load / $350 unload",
+    price: "$400 load / $350 unload",
   },
 ];
 
@@ -190,7 +170,7 @@ const faqs = [
   {
     question: "Do you serve areas outside Alabama?",
     answer:
-      "Yes. We handle long-distance moves across the Southeast, including Georgia and neighboring states.",
+      "Yes. Availability depends on the date and route. Share your pickup and drop-off locations when requesting a quote.",
   },
   {
     question: "What if my date changes?",
@@ -227,7 +207,7 @@ const faqs = [
   {
     question: "Will the movers assemble all my furniture?",
     answer:
-      "BBA Movers will charge an assembly fee of $50 per item for beds, washing machines, and dryers. Any other assembly will be taken care of for free (for example, dressers and tables).",
+      "Assembly fees may apply in some cases.",
   },
   {
     question: "Will I need to pay extra for my furniture to be wrapped?",
@@ -286,7 +266,7 @@ export default function Home() {
           <div className="hidden items-center gap-4 text-sm text-[color:var(--muted)] md:flex">
             <span>Montgomery-based moving crew</span>
             <span className="h-1 w-1 rounded-full bg-[color:var(--brand-ember)]/40" />
-            <span>Residential, Commercial &amp; Long Distance</span>
+            <span>Residential, Piano &amp; Movers Only</span>
           </div>
           <div className="hidden items-center gap-3 md:flex">
             <a
@@ -313,16 +293,15 @@ export default function Home() {
             <div className="relative z-10 grid items-center gap-12 lg:grid-cols-[1.1fr_0.9fr]">
               <div className="text-[17px] sm:text-[18px]">
                 <p className="text-xs uppercase tracking-[0.2em] text-[color:var(--muted)]">
-                  Residential & Commercial Moving
+                  Residential Moving
                 </p>
                 <h1 className="section-title mt-4 text-4xl font-semibold leading-tight text-[color:var(--ink)] sm:text-6xl">
                   Movers in Montgomery, AL Serving Alabama and Georgia
                 </h1>
                 <p className="mt-4 max-w-xl text-[18px] text-[color:var(--muted)] sm:text-[19px]">
                   <span className="text-[color:var(--ink)]">
-                    Residential, commercial, piano, movers-only, and
-                    long-distance moving help with clear pricing and careful
-                    crews.
+                    Residential, piano, and movers-only moving help with clear
+                    pricing and careful crews.
                   </span>
                 </p>
                 <div className="mt-6 flex flex-wrap gap-3">
@@ -402,12 +381,7 @@ export default function Home() {
                       src={
                         service.title === "Residential Moving in Alabama"
                           ? "/Residential%20Moving.png"
-                          : service.title === "Commercial Moving Services"
-                            ? "/gallery-2.jpg"
-                            : service.title ===
-                                "Long Distance Moving from Alabama to Georgia"
-                              ? "/gallery-12.jpg"
-                              : service.title ===
+                          : service.title ===
                                   "Movers Only Loading and Unloading"
                                 ? "/gallery-13.jpg"
                                 : "/BBA_Movers_Piano_Move.png"
@@ -435,9 +409,9 @@ export default function Home() {
                 Alabama movers serving Georgia routes too.
               </h2>
               <p className="mt-4 text-sm text-[color:var(--muted)]">
-                BBA Movers helps with local moves, one-way truck moves, and
-                long-distance relocations throughout Alabama and Georgia,
-                including apartment, home, office, piano, loading, and
+                BBA Movers helps with local and one-way truck moves throughout
+                Alabama and Georgia, including
+                apartment, home, piano, loading, and
                 unloading jobs.
               </p>
             </div>
@@ -677,7 +651,7 @@ export default function Home() {
                 <div className="mt-6 grid gap-3 text-sm text-[color:var(--muted)]">
                   <div className="flex items-center gap-2">
                     <span className="h-2 w-2 rounded-full bg-[color:var(--brand-tangerine)]" />
-                    Residential, commercial &amp; long distance
+                    Residential, piano &amp; movers only
                   </div>
                   <div className="flex items-center gap-2">
                     <span className="h-2 w-2 rounded-full bg-[color:var(--brand-tangerine)]" />
@@ -732,8 +706,7 @@ export default function Home() {
               BBA Movers
             </p>
             <p className="text-xs text-[color:var(--muted)]">
-              Montgomery-based residential, commercial, and long-distance
-              movers
+              Montgomery-based residential, piano, and movers-only services
             </p>
           </div>
           <div className="flex flex-wrap items-center gap-4 text-sm text-[color:var(--muted)]">

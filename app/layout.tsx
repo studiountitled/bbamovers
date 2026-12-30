@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     template: `%s | ${businessName}`,
   },
   description:
-    "Montgomery movers for residential, commercial, piano, movers-only, and long-distance moves across Alabama and Georgia. Call 334-912-2747 for a quote.",
+    "Montgomery movers for residential, piano, and movers-only moves across Alabama and Georgia. Call 334-912-2747 for a quote.",
   applicationName: businessName,
   authors: [{ name: businessName }],
   creator: businessName,
@@ -44,7 +44,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Movers in Montgomery, AL | BBA Movers",
     description:
-      "Montgomery-based movers serving Alabama and Georgia with truck packages, movers-only loading help, piano moving, and long-distance routes.",
+      "Montgomery-based movers serving Alabama and Georgia with truck packages, movers-only loading help, and piano moving.",
     url: "/",
     siteName: businessName,
     images: [
@@ -62,7 +62,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Movers in Montgomery, AL | BBA Movers",
     description:
-      "Residential, commercial, piano, movers-only, and long-distance moving across Alabama and Georgia.",
+      "Residential, piano, and movers-only moving across Alabama and Georgia.",
     images: ["/Moving%20photo.png"],
   },
   icons: {

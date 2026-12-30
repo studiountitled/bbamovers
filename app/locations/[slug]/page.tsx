@@ -67,7 +67,7 @@ export default async function LocationDetailPage({ params }: PageProps) {
     {
       question: `What moving services are available in ${location.city}?`,
       answer:
-        "BBA Movers offers residential, commercial, piano, long-distance, and movers-only loading and unloading services. Availability depends on the date and route.",
+        "BBA Movers offers residential, piano, and movers-only loading and unloading services. Availability depends on the date and route.",
     },
     {
       question: `How do I get a moving quote for ${location.city}?`,

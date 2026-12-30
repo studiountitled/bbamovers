@@ -6,7 +6,7 @@ import { businessName, displayPhone, seoServices } from "@/lib/seo";
 export const metadata: Metadata = {
   title: "Moving Services in Alabama and Georgia",
   description:
-    "Explore BBA Movers services for residential moving, commercial moving, piano moving, movers-only loading, and long-distance moves across Alabama and Georgia.",
+    "Explore BBA Movers services for residential moving, piano moving, and movers-only loading across Alabama and Georgia.",
   alternates: {
     canonical: "/services",
   },
@@ -31,9 +31,8 @@ export default function ServicesPage() {
             Moving Services in Alabama and Georgia
           </h1>
           <p className="mt-5 max-w-3xl text-[color:var(--muted)]">
-            Get help with local home moves, office relocations, piano moves,
-            movers-only loading and unloading, and long-distance routes across
-            Alabama, Georgia, and nearby Southeast communities.
+            Get help with local home moves, piano moves, and movers-only loading
+            and unloading across Alabama and Georgia.
           </p>
         </section>
 
