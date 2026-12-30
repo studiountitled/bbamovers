@@ -161,6 +161,9 @@ const galleryImages = [
   "/gallery-1.jpg",
 ];
 
+const googleReviewsUrl =
+  "https://www.google.com/search?q=bbamovers+reviews&sca_esv=ea4fb1fcc8907a1d&sxsrf=AKL5yDibsXujPLi0tt-W9aXVZDD4HamM6Q%3A1798596975463&source=hp&ei=b2k0a8faGfnHruEPprSCgA8&iflsig=AHSINFcAAAAAazR3f-mzDhAerippWjGtB77430HA8GOG&uact=5&oq=bbamovers+reviews&gs_lp=Egdnd3Mtd2l6IhFiYmFtb3ZlcnMgcmV2aWV3czIHECEYChigATIHECEYChigATIHECEYChigATIHECEYChigAUifBFAAWABwAHgAkAEAmAGjAaABowGqAQMwLjGwAQC4AQPIAQD4AQL4AQGYAgGgAq0BmAMA4gMEGAAgXeIDBBgAIF7iAwQYACBf4gMEGAAgYOIDBBgAIGHiAwQYACBikgcDMC4xoAfiBLIHAzAuMbgHrQHCBwMyLTHIBwSACAE&sclient=gws-wiz#lrd=0x8e890f3a3893a9e7:0x3b6f43acd9feaf35,1,,,,";
+
 const faqs = [
   {
     question: "How fast can I get a quote?",
@@ -593,8 +596,19 @@ export default function Home() {
                 <h2 className="section-title mt-3 text-3xl font-semibold">
                   Real People, Real Reviews
                 </h2>
+                <p className="mt-2 text-sm text-[color:var(--muted)]">
+                  See what customers are saying about BBA Movers on Google.
+                </p>
               </div>
               <div className="flex flex-wrap gap-3">
+                <a
+                  className="cta-button rounded-full px-4 py-2 text-sm font-semibold"
+                  href={googleReviewsUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Read Google Reviews
+                </a>
                 <a
                   className="outline-button rounded-full px-4 py-2 text-sm font-semibold"
                   href={thumbtackUrl}
